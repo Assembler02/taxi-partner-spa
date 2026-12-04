@@ -58,7 +58,7 @@ export default function Navbar({ view, onNavigate }) {
               </li>
             ))}
           </ul>
-          <button className="btn btn-accent nav-cta" type="button" onClick={() => go('services')}>
+          <button className="btn btn-accent nav-cta" type="button" onClick={() => go('apply')}>
             Become a Driver
           </button>
         </div>

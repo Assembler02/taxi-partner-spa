@@ -5,6 +5,7 @@ import Footer from './components/Footer.jsx'
 import Home from './views/Home.jsx'
 import Services from './views/Services.jsx'
 import Offices from './views/Offices.jsx'
+import BecomeDriver from './views/BecomeDriver.jsx'
 
 export default function App() {
   const [view, setView] = useState('home')
@@ -24,6 +25,7 @@ export default function App() {
         {view === 'home' && <Home onNavigate={navigate} />}
         {view === 'services' && <Services />}
         {view === 'offices' && <Offices />}
+        {view === 'apply' && <BecomeDriver key="apply-wizard" />}
       </main>
       <Footer onNavigate={navigate} />
     </div>

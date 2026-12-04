@@ -44,7 +44,7 @@ export default function Home({ onNavigate }) {
             A flat 170 PLN weekly fee. No percentage taken from your fares. Payouts land the same day you drive.
           </p>
           <div className="hero-actions">
-            <button className="btn btn-accent" type="button" onClick={() => onNavigate('services')}>
+            <button className="btn btn-accent" type="button" onClick={() => onNavigate('apply')}>
               Apply Now
             </button>
             <button className="btn btn-ghost" type="button" onClick={() => onNavigate('services')}>
